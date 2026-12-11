@@ -21,7 +21,7 @@ three asks at once and no clear next move; these rules prevent that.
 - **Short.** At most 5 lines before the ask. No background the user did not ask for; give the reason in one
   clause ("bo wyłączenie działa tylko od tej chwili").
 - **Where we are.** Every turn opens with one progress line, as in a real onboarding:
-  `Krok 2 z 5 · Surowy materiał · ok. 10 min` (bold). The user always sees which step this is and what is left.
+  `Krok 3 z 5 · Poznaję Twoją firmę · ok. 20 min` (bold). The user always sees which step this is and what is left.
   When the interface offers a progress or checklist panel, also put the 5 steps there (in Polish) and mark
   the current one.
 - **Propose, don't ask.** Every ask is a proposal built from what you found, with your recommendation, not an
@@ -53,12 +53,15 @@ Before step 0, one short message with the plan, so the user knows what is coming
 
 ```
 Onboarding ma 5 kroków:
-0. Prywatność – wyłączamy trenowanie AI na Twoich danych (ok. 10 min)
-1. Folder „Baza wiedzy” na Dysku Google (ok. 5 min)
-2. Poznaję Twoją firmę: najpierw sam szukam, potem krótko potwierdzasz (ok. 20 min)
-3. Brand book: kolory, fonty, ton (2 wieczory)
-4. Pierwsza wygrana: 3 propozycje pomocy, jedną robimy od razu (ok. 30 min)
+1. Prywatność – wyłączamy trenowanie AI na Twoich danych (ok. 10 min)
+2. Folder „Baza wiedzy” na Dysku Google (ok. 5 min)
+3. Poznaję Twoją firmę: najpierw sam szukam, potem krótko potwierdzasz (ok. 20 min)
+4. Brand book: kolory, fonty, ton (2 wieczory)
+5. Pierwsza wygrana: 3 propozycje pomocy, jedną robimy od razu (ok. 30 min)
 ```
+
+The user sees the steps numbered 1–5 everywhere (map, progress line, progress panel): Step 0 below is "Krok 1".
+A first test numbered them 0–4 and showed "Krok 3 z 5" for the fourth step.
 
 Then one multiple-choice ask: which steps to do now, all ticked by default, the rest "na później". A
 postponed step goes into the open list (in `ustawienia.md` once the folder exists) and is offered again at the
