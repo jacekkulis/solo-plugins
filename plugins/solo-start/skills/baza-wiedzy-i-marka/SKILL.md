@@ -20,15 +20,16 @@ three asks at once and no clear next move; these rules prevent that.
   thing only after the answer.
 - **Short.** At most 5 lines before the ask. No background the user did not ask for; give the reason in one
   clause ("bo wyłączenie działa tylko od tej chwili").
-- **Choices, not open questions.** When the interface offers a tool for asking with options, use it. Otherwise
-  give numbered options the user answers with a number, the recommended one first. Build options from what you
-  can see (e.g. the connectors already attached) instead of asking the user to list them.
-- **Always the question tool** when the interface has one, for every choice, not only the first.
-- **Every ask can be skipped.** Offer "Pomiń / zrobię później" as an option each time. A skipped item goes
-  into `ustawienia.md` as open, and the summary at the end of the run lists what is still open.
-- **Check before asking.** When a connector can read the answer (e.g. an account's data region), read it and
-  ask the user only to confirm.
-- **End with "Twój ruch:"** followed by exactly one concrete action ("kliknij …, potem napisz »gotowe«").
+- **Where we are.** Every turn opens with one progress line, as in a real onboarding:
+  `Krok 2 z 5 · Surowy materiał · ok. 10 min` (bold). The user always sees which step this is and what is left.
+- **Propose, don't ask.** Every ask is a proposal built from what you found, with your recommendation, not an
+  open question and never "napisz »pomiń«". Use the interface's question tool for every ask, the recommended
+  option first and marked "(polecam)", typically: accept / change / "Na później". Without the tool, the same
+  as numbered options. A postponed item goes into `ustawienia.md` as open, and the end of the run lists it.
+- **Look before asking.** What a connector or the web can answer (an account's data region, the user's
+  website, files already on Drive), read first and ask the user only to confirm or correct.
+- **End with "Twój ruch:"** followed by exactly one concrete action ("kliknij …, potem napisz »gotowe«"), or
+  "wybierz w okienku" when the question tool carries the ask.
 - Ask about the business (trade, clients) only in the step that needs it, not ahead of time.
 
 ## Rules that hold for every step
@@ -49,11 +50,12 @@ three asks at once and no clear next move; these rules prevent that.
 Before step 0, one short message with the plan, so the user knows what is coming and can postpone parts:
 
 ```
-Onboarding ma 4 kroki:
+Onboarding ma 5 kroków:
 0. Prywatność – wyłączamy trenowanie AI na Twoich danych (ok. 10 min)
 1. Folder „Baza wiedzy” na Dysku Google (ok. 5 min)
-2. Surowy materiał: linki, zdjęcia, krótki wywiad (1–2 wieczory, w swoim tempie)
+2. Poznaję Twoją firmę: najpierw sam szukam, potem krótko potwierdzasz (ok. 20 min)
 3. Brand book: kolory, fonty, ton (2 wieczory)
+4. Pierwsza wygrana: 3 propozycje pomocy, jedną robimy od razu (ok. 30 min)
 ```
 
 Then one multiple-choice ask: which steps to do now, all ticked by default, the rest "na później". A
@@ -106,10 +108,22 @@ Tool permissions: the first time a connector asks for approval, tell the user in
 option that always allows it for this tool, so later steps run without clicks (exact label in claude.ai: [TO
 VERIFY]).
 
-## Step 2: raw material
+## Step 2: getting to know the business
 
-Give the user this list, then collect answers in conversation. Save each answer as a file in the right folder
-(Drive connector), named by topic, not by date.
+So the user does not have to tell everything from scratch, look first, then confirm.
+
+1. **Consent, one ask:** "Mogę najpierw sam poszukać: Twoja strona i profile w sieci, pliki na Dysku, Twoje
+   wysłane maile?" Options: "Tak, wszystko (polecam)" / "Tylko sieć" / "Nie, zapytaj mnie".
+2. **Research** within that consent: web search for the user and the business; Drive files; the user's own sent
+   mail for how they write and to whom they sell (read only; store conclusions, never other people's data).
+3. **Findings as proposals, one per turn**, each with a draft the user only confirms or corrects, e.g.:
+   "Znalazłem stronę X i profil Y. Zapisuję do `marka/linki.md`?" [Zapisz (polecam) / Popraw / Na później].
+   Interview answers too: propose your reading ("Z tego, co widzę, 3 słowa: konkretnie, spokojnie, rzetelnie
+   – pasuje?") instead of asking the open question.
+4. Ask openly only what research could not answer.
+
+Save each confirmed item as a file in the right folder (Drive connector), named by topic, not by date. What
+the step collects:
 
 **marka/**
 - logo files they have (none is fine)
@@ -164,6 +178,16 @@ Publish in three forms:
    to paste (about 10 minutes).
 
 Then the same colours and fonts on the user's website or gallery, and in the e-mail signature.
+
+## Step 4: first win
+
+From everything found and confirmed, propose 3 concrete ways to help this business, no generalities. Each:
+what the user gets, how often, what you need from them. Base each on something specific you found (a
+repeated task in their mail, a gap on their website, a segment from `oferta/`). Show them as a short page
+(artifact or doc on Drive, `Baza wiedzy/propozycje.md`), then one ask with the question tool: which one now,
+your recommendation first.
+
+Do the chosen one now, to the end, as a draft the user approves; nothing is sent or published by you.
 
 ## Done when
 

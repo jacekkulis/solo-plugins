@@ -1,6 +1,6 @@
 ---
 name: lessons
-description: Keeps the user's own lessons file so Claude does not ask the same thing twice. Use at the start of any work task for the user's business (an offer, an e-mail to a client, a post, a contract, pricing) to read `Baza wiedzy/lekcje.md`, and at the end of such a task to propose one new entry. Also when the user says "zapamiętaj", "dopisz do lekcji" or asks what Claude has learned.
+description: Keeps the user's own lessons file so Claude does not ask the same thing twice. Also shows or clears what is known about the user ("co o mnie wiesz", "czysta karta"). Use at the start of any work task for the user's business (an offer, an e-mail to a client, a post, a contract, pricing) to read `Baza wiedzy/lekcje.md`, and at the end of such a task to propose one new entry. Also when the user says "zapamiętaj", "dopisz do lekcji" or asks what Claude has learned.
 ---
 
 # Lessons
@@ -35,3 +35,10 @@ only; edit or remove an existing entry only when the user asks.
 ## When asked "czego się nauczyłeś"
 
 Summarise the file by area in a few lines and offer to remove entries that no longer hold.
+
+## When asked "co o mnie wiesz" or for a clean slate
+
+Show everything kept about the user: `lekcje.md`, `ustawienia.md` and the files in `Baza wiedzy/marka/`, grouped
+as preferences (style, tone), business data (clients, offers), settings (tools, checks). Then one ask per group
+with the question tool: keep (polecam) / delete selected / delete all. Delete nothing without that answer, then
+show what is left.
