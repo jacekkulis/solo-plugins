@@ -28,6 +28,9 @@ three asks at once and no clear next move; these rules prevent that.
   open question and never "napisz »pomiń«". Use the interface's question tool for every ask, the recommended
   option first and marked "(polecam)", typically: accept / change / "Na później". Without the tool, the same
   as numbered options. A postponed item goes into `ustawienia.md` as open, and the end of the run lists it.
+- **Each question stands on its own.** The question tool often covers the text above it, so the question
+  itself names the step and the proposal ("Krok 4 · Brand book: przyjmuję Twoją obecną paletę?"), never
+  "Pasuje?" alone.
 - **Look before asking.** What a connector or the web can answer (an account's data region, the user's
   website, files already on Drive), read first and ask the user only to confirm or correct.
 - **End with "Twój ruch:"** followed by exactly one concrete action ("kliknij …, potem napisz »gotowe«"), or
@@ -63,7 +66,11 @@ Onboarding ma 5 kroków:
 The user sees the steps numbered 1–5 everywhere (map, progress line, progress panel): Step 0 below is "Krok 1".
 A first test numbered them 0–4 and showed "Krok 3 z 5" for the fourth step.
 
-Then one multiple-choice ask: which steps to do now, all ticked by default, the rest "na później". A
+Then one single-choice ask: "Wszystkie po kolei (polecam)" / "Wybiorę kroki". Only after "Wybiorę kroki" a
+multiple-choice ask with the steps alone; a first test mixed "all" with single steps in one list and it read as
+unclear. Dependencies (section numbers of this file): step 3 (brand book) needs step 1 (a place for files) and step 2
+(material); step 4 (first win) needs step 2. When a chosen step lacks one, one ask: add the missing step (polecam) / go on with the short version
+(five interview questions instead of research; files offered for download and saved once the folder exists). A
 postponed step goes into the open list (in `ustawienia.md` once the folder exists) and is offered again at the
 end of the run and in the next conversation that starts onboarding. Postponing step 0 is allowed, but say in
 one sentence that no client data should go into any tool until it is done.
@@ -101,6 +108,9 @@ Baza wiedzy/
   warsztat/        (craft notes; for a photographer: lighting setups)
   ustawienia.md
 ```
+
+Without a Drive connector, say so once, give every file as a download and list in the run card where each
+belongs (`Baza wiedzy/marka/marka.md` and so on), so the user can put them in place.
 
 If the connector cannot create folders, give the user the five names and wait until they confirm. Adjust
 `oferta/` and `warsztat/` names to the user's trade; keep `marka/` and `umowy-wzory/`.
@@ -158,6 +168,10 @@ Done when `marka/` has the links, at least 10 works and `wywiad.md`. The other f
 
 ## Step 3: brand book (two evenings)
 
+**When a brand already exists** (in memory, on Drive, on the user's website), one ask before evening 1:
+"Przyjmuję obecną markę i robię tylko brakujące elementy (polecam)" / "Od nowa" / "Test obok, obecna zostaje bez
+zmian".
+
 Principle: a brand book is decisions with roles. Every colour and font knows what it is for; the only hard
 decision is the three accent colours. For a visual trade one more rule: **the brand must not compete with the
 work** – mostly neutral surfaces, small muted accents, the work carries the colour.
@@ -165,7 +179,7 @@ work** – mostly neutral surfaces, small muted accents, the work carries the co
 **Evening 1 – the decision.** Working as a brand identity designer, from the files in `Baza wiedzy/marka/` (Drive): ask up to
 5 questions the interview did not answer, then propose 3 variants. Each variant: 3 accent colours + background
 + card colour, the role of each, and one sentence on how it works with the user's own work. Show them as a page
-with swatches next to the user's works. Tell the user to sleep on it.
+with swatches next to the user's works. Then one ask: "Prześpię się z tym (polecam)" / "Wybieram teraz"; a choice made the same evening is allowed.
 
 **Evening 2 – the rest.** For the chosen variant:
 - 2 Google Fonts with full Polish characters, available in Canva (headings, body); scale H1/H2/body/caption
