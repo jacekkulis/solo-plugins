@@ -23,6 +23,11 @@ three asks at once and no clear next move; these rules prevent that.
 - **Choices, not open questions.** When the interface offers a tool for asking with options, use it. Otherwise
   give numbered options the user answers with a number, the recommended one first. Build options from what you
   can see (e.g. the connectors already attached) instead of asking the user to list them.
+- **Always the question tool** when the interface has one, for every choice, not only the first.
+- **Every ask can be skipped.** Offer "Pomiń / zrobię później" as an option each time. A skipped item goes
+  into `ustawienia.md` as open, and the summary at the end of the run lists what is still open.
+- **Check before asking.** When a connector can read the answer (e.g. an account's data region), read it and
+  ask the user only to confirm.
 - **End with "Twój ruch:"** followed by exactly one concrete action ("kliknij …, potem napisz »gotowe«").
 - Ask about the business (trade, clients) only in the step that needs it, not ahead of time.
 
@@ -35,16 +40,38 @@ three asks at once and no clear next move; these rules prevent that.
   HubSpot, Zoho CRM and Pipedrive connectors). Give the path, ask for confirmation, never claim a setting is done.
 - **Raw is fine.** Screenshots, voice notes, pasted text. Order comes later; do not ask the user to polish.
 
+## Opening turn: the map
+
+Before step 0, one short message with the plan, so the user knows what is coming and can postpone parts:
+
+```
+Onboarding ma 4 kroki:
+0. Prywatność – wyłączamy trenowanie AI na Twoich danych (ok. 10 min)
+1. Folder „Baza wiedzy” na Dysku Google (ok. 5 min)
+2. Surowy materiał: linki, zdjęcia, krótki wywiad (1–2 wieczory, w swoim tempie)
+3. Brand book: kolory, fonty, ton (2 wieczory)
+```
+
+Then one multiple-choice ask: which steps to do now, all ticked by default, the rest "na później". A
+postponed step goes into the open list (in `ustawienia.md` once the folder exists) and is offered again at the
+end of the run and in the next conversation that starts onboarding. Postponing step 0 is allowed, but say in
+one sentence that no client data should go into any tool until it is done.
+
+When a conversation starts onboarding again, read `ustawienia.md` first and offer only the open steps.
+
 ## Step 0: privacy before any data
 
 Run it as separate turns; each turn is one message with one ask.
 
 - **Turn 1:** only the Claude setting. Settings → Privacy → turn off "Help improve Claude". "Twój ruch:" click
   it, then write "gotowe". Nothing else in this message: no tool list, no questions about the business.
-- **Turn 2:** which connected tools will hold client data. List the connectors you can see as numbered options
-  (plus "żadne z nich" and "coś innego"), and ask the user to answer with the numbers.
-- **Turn 3, one per chosen tool:** the user checks model-training default, data region and data-processing
-  agreement in that tool. Give the path if you know it; otherwise say where to look. Training opt-outs usually
+- **Turn 2:** which connected tools will hold client data. List every connector you can see as options, mail
+  and file storage included (they hold client data too), plus "żadne z nich" and "coś innego"; multiple
+  choice. Use the interface's question tool when present, numbered options otherwise.
+- **Turn 3, one per chosen tool, one setting per turn:** model-training default, then data region, then
+  data-processing agreement. Read through the connector what it can show; state the DPA as a fact with its
+  link when the vendor includes it in its terms. Give the path if you know it; otherwise say where to look.
+  Only settings that govern the data this tool holds; no settings of other products from the same vendor. Training opt-outs usually
   apply only from the moment they are switched, so this happens before the tool's first record.
 - After the last tool: record what was checked in `Baza wiedzy/ustawienia.md` (tool, setting, date, confirmed
   by the user) once the folder exists in step 1.
@@ -67,8 +94,13 @@ Baza wiedzy/
 If the connector cannot create folders, give the user the five names and wait until they confirm. Adjust
 `oferta/` and `warsztat/` names to the user's trade; keep `marka/` and `umowy-wzory/`.
 
-Then add the `marka/` folder to the claude.ai project the user works in (when this text runs as project
-instructions, that is this project; otherwise ask the user to create a project "Marka").
+No Claude project is needed: Claude cannot create projects, and the Drive connector reads the folder in any
+conversation. Whenever brand, offer or tone matters, read `Baza wiedzy/marka/marka.md` (or the raw files in
+`marka/` before it exists) through the connector first.
+
+Tool permissions: the first time a connector asks for approval, tell the user in one line they can choose the
+option that always allows it for this tool, so later steps run without clicks (exact label in claude.ai: [TO
+VERIFY]).
 
 ## Step 2: raw material
 
@@ -107,7 +139,7 @@ Principle: a brand book is decisions with roles. Every colour and font knows wha
 decision is the three accent colours. For a visual trade one more rule: **the brand must not compete with the
 work** – mostly neutral surfaces, small muted accents, the work carries the colour.
 
-**Evening 1 – the decision.** Working as a brand identity designer, from the files in the project: ask up to
+**Evening 1 – the decision.** Working as a brand identity designer, from the files in `Baza wiedzy/marka/` (Drive): ask up to
 5 questions the interview did not answer, then propose 3 variants. Each variant: 3 accent colours + background
 + card colour, the role of each, and one sentence on how it works with the user's own work. Show them as a page
 with swatches next to the user's works. Tell the user to sleep on it.
@@ -132,7 +164,7 @@ Then the same colours and fonts on the user's website or gallery, and in the e-m
 ## Done when
 
 - `ustawienia.md` lists every tool checked in step 0, confirmed by the user.
-- In a new conversation in the "Marka" project, asked for an offer slide, Claude uses the right colours and
+- In a new conversation, asked for an offer slide, Claude uses the right colours and
   fonts without being reminded.
 - A new Canva design opens with the brand's colours and fonts.
 
