@@ -229,5 +229,9 @@ Do the chosen one now, to the end, as a draft the user approves; nothing is sent
 Ask the user for a short run card in `ustawienia.md`: minutes per step, where they got stuck, what they had to
 ask someone about. Every question they had to ask someone else is a gap in this skill.
 
+Give the link to the `Baza wiedzy/` folder on Drive with one sentence on what lies where (brand in `marka/`, checked
+settings and open items in `ustawienia.md`, lessons in `lekcje.md`). It is the user's own folder: they may read and
+correct anything; when a file Claude expects is missing later, Claude offers to recreate it.
+
 Close with two lines the user will need later: "Gdy coś nie działa, napisz »zgłoś problem«." and "Przy
 każdej pracy dla firmy będę zapisywać lekcje w `lekcje.md`, żeby nie pytać dwa razy."

@@ -1,6 +1,6 @@
 {
   "name": "solo-start",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "description": "Pierwszy krok jednoosobowej firmy z Claude: prywatność, baza wiedzy, brand book; zgłaszanie problemów i lekcje, żeby Claude nie pytał dwa razy.",
   "author": { "name": "Jacek Kuliś" }
 }
