@@ -175,6 +175,8 @@ with swatches next to the user's works. Tell the user to sleep on it.
 - logo: if none, the name set in the heading font
 - one example card or slide in each theme
 
+Before publishing, check that `Baza wiedzy/` exists on Drive. If step 1 was postponed, one ask first: "Zakładam teraz folder, żeby brand book nie został tylko w tej rozmowie?" [Tak (polecam) / Na później]. Files left only as chat attachments get lost; a first test ended with the PDF and `marka.md` as downloads only.
+
 Publish in three forms:
 1. **PDF** (about 7 pages: cover, logo, type, colours, neutrals, themes, example) – to show and send.
 2. **`marka/marka.md`** – colours with hex codes and roles, fonts, tone, do/don't rules. This is what Claude
