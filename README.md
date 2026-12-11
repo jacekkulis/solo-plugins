@@ -17,4 +17,4 @@ cd plugins/solo-start && zip -qr ../../solo-start.plugin . -x '.*DS_Store'
 
 | Plugin | What it does |
 |---|---|
-| `solo-start` | Privacy settings before any data, a knowledge-base folder on Google Drive, a short interview, and a brand book (PDF, `marka.md`, Canva Brand Kit). |
+| `solo-start` | Privacy settings before any data, a knowledge-base folder on Google Drive, a short interview, and a brand book (PDF, `marka.md`, Canva Brand Kit). Plus `report-problem` (fix first, then an e-mail draft to the person who helps) and `lessons` (`Baza wiedzy/lekcje.md`, read before work, one entry proposed after). |

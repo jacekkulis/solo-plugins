@@ -1,6 +1,6 @@
 {
   "name": "solo-start",
-  "version": "0.1.7",
-  "description": "Pierwszy krok jednoosobowej firmy z Claude: ustawienia prywatności, baza wiedzy na Dysku Google i brand book, krok po kroku.",
+  "version": "0.2.0",
+  "description": "Pierwszy krok jednoosobowej firmy z Claude: prywatność, baza wiedzy, brand book; zgłaszanie problemów i lekcje, żeby Claude nie pytał dwa razy.",
   "author": { "name": "Jacek Kuliś" }
 }

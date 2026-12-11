@@ -183,3 +183,6 @@ Then the same colours and fonts on the user's website or gallery, and in the e-m
 
 Ask the user for a short run card in `ustawienia.md`: minutes per step, where they got stuck, what they had to
 ask someone about. Every question they had to ask someone else is a gap in this skill.
+
+Close with two lines the user will need later: "Gdy coś nie działa, napisz »zgłoś problem«." and "Przy
+każdej pracy dla firmy będę zapisywać lekcje w `lekcje.md`, żeby nie pytać dwa razy."
