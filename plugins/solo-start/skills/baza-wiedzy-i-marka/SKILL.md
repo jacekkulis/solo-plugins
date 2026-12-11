@@ -38,6 +38,10 @@ three asks at once and no clear next move; these rules prevent that.
   are not public. If the user pastes such data, say so and do not save it.
 - **Settings are the user's clicks.** Connectors cannot change account settings (verified 2026-12-11 for the
   HubSpot, Zoho CRM and Pipedrive connectors). Give the path, ask for confirmation, never claim a setting is done.
+- **No workarounds.** If a tool or connector is missing or blocked, say which one and stop that step; never
+  reach the same goal through another connector or service. Most common cause: the tool is blocked in the
+  connector's own settings (Customize → the connector → tool permissions); after changing it the user opens a
+  new conversation, because the tool list loads when a conversation starts.
 - **Raw is fine.** Screenshots, voice notes, pasted text. Order comes later; do not ask the user to polish.
 
 ## Opening turn: the map
