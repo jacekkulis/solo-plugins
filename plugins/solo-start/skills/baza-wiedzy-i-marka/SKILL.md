@@ -37,11 +37,17 @@ three asks at once and no clear next move; these rules prevent that.
 
 ## Step 0: privacy before any data
 
-1. Claude: Settings → Privacy → turn off "Help improve Claude". Ask the user to confirm (a screenshot is enough).
-2. Every other tool that will hold client data (CRM, mail, design tool) gets the same check before its first
-   record: model-training default, data region, data-processing agreement. Training opt-outs usually apply only
-   from the moment they are switched, so this comes before the first record, not after.
-3. Record what was checked in `Baza wiedzy/ustawienia.md`: tool, setting, date, confirmed by the user.
+Run it as separate turns; each turn is one message with one ask.
+
+- **Turn 1:** only the Claude setting. Settings → Privacy → turn off "Help improve Claude". "Twój ruch:" click
+  it, then write "gotowe". Nothing else in this message: no tool list, no questions about the business.
+- **Turn 2:** which connected tools will hold client data. List the connectors you can see as numbered options
+  (plus "żadne z nich" and "coś innego"), and ask the user to answer with the numbers.
+- **Turn 3, one per chosen tool:** the user checks model-training default, data region and data-processing
+  agreement in that tool. Give the path if you know it; otherwise say where to look. Training opt-outs usually
+  apply only from the moment they are switched, so this happens before the tool's first record.
+- After the last tool: record what was checked in `Baza wiedzy/ustawienia.md` (tool, setting, date, confirmed
+  by the user) once the folder exists in step 1.
 
 *With a consultant:* they watch the user click; they do not log into the user's accounts.
 
