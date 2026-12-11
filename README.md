@@ -5,7 +5,10 @@ Generic Claude plugins for solo business owners. Nothing here is tied to a speci
 ## Install (claude.ai, no terminal)
 
 Customize → Plugins → Add → Add marketplace → Add from a repository → `<owner>/solo-plugins`, then install
-`solo-start`. In a new chat: "zacznijmy onboarding".
+`solo-start`. In a new chat: `/solo-onboarding`.
+
+Install it from Chat. In the desktop app, Chat and Code keep separate plugin lists, so a plugin added under Code
+does not appear in Chat.
 
 Without GitHub: build `solo-start.plugin` and use Add → Upload plugin:
 

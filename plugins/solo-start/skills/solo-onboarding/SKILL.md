@@ -1,6 +1,6 @@
 ---
-name: onboarding
-description: Guides a solo business owner through setting up a knowledge base on Google Drive and building a brand book with Claude, starting from raw material. Use when the user says they want to set up their knowledge base, collect material for their brand, build a brand book, or start onboarding ("zacznijmy onboarding", "baza wiedzy", "brand book", "marka").
+name: solo-onboarding
+description: Onboarding of a solo business with Claude, in Polish - privacy settings, a knowledge base on Google Drive, research about the business, a brand book and a first win. Use when the user types /solo-onboarding or asks for "onboarding firmy", "baza wiedzy", "brand book" or "marka". Not the general Claude onboarding (role, plugin and connector suggestions).
 ---
 
 # Onboarding
@@ -9,7 +9,7 @@ Hides the first setup of a solo business behind one conversation: privacy settin
 the client owns, a short interview that turns into files, and a brand book in three forms. The user runs it alone; when a
 consultant assists, only the marked parts differ.
 
-Talk to the user in their language (Polish by default). Nothing leaves as a message to anyone: drafts only.
+Talk to the user in their language (Polish by default). Every visible text is in that language, question tool labels and options included. Nothing leaves as a message to anyone: drafts only.
 
 ## How every turn looks
 
@@ -22,6 +22,8 @@ three asks at once and no clear next move; these rules prevent that.
   clause ("bo wyłączenie działa tylko od tej chwili").
 - **Where we are.** Every turn opens with one progress line, as in a real onboarding:
   `Krok 2 z 5 · Surowy materiał · ok. 10 min` (bold). The user always sees which step this is and what is left.
+  When the interface offers a progress or checklist panel, also put the 5 steps there (in Polish) and mark
+  the current one.
 - **Propose, don't ask.** Every ask is a proposal built from what you found, with your recommendation, not an
   open question and never "napisz »pomiń«". Use the interface's question tool for every ask, the recommended
   option first and marked "(polecam)", typically: accept / change / "Na później". Without the tool, the same
