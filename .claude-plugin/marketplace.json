@@ -1,0 +1,12 @@
+{
+  "name": "solo-plugins",
+  "owner": { "name": "Jacek Kuliś" },
+  "description": "Pluginy Claude dla jednoosobowych firm.",
+  "plugins": [
+    {
+      "name": "solo-start",
+      "source": "./plugins/solo-start",
+      "description": "Pierwszy krok jednoosobowej firmy z Claude: prywatność, baza wiedzy, brand book."
+    }
+  ]
+}
