@@ -1,9 +1,9 @@
 ---
-name: baza-wiedzy-i-marka
+name: onboarding
 description: Guides a solo business owner through setting up a knowledge base on Google Drive and building a brand book with Claude, starting from raw material. Use when the user says they want to set up their knowledge base, collect material for their brand, build a brand book, or start onboarding ("zacznijmy onboarding", "baza wiedzy", "brand book", "marka").
 ---
 
-# Knowledge base and brand book
+# Onboarding
 
 Hides the first setup of a solo business behind one conversation: privacy settings, a Drive folder
 the client owns, a short interview that turns into files, and a brand book in three forms. The user runs it alone; when a
