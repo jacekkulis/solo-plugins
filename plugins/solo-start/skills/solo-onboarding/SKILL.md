@@ -119,9 +119,9 @@ No Claude project is needed: Claude cannot create projects, and the Drive connec
 conversation. Whenever brand, offer or tone matters, read `Baza wiedzy/marka/marka.md` (or the raw files in
 `marka/` before it exists) through the connector first.
 
-Tool permissions: the first time a connector asks for approval, tell the user in one line they can choose the
-option that always allows it for this tool, so later steps run without clicks (exact label in claude.ai: [TO
-VERIFY]).
+Tool permissions: the first time a connector asks for approval, tell the user in one line to click "Allow always"
+when the dialog offers it, so later steps run without clicks; otherwise "Allow once" each time (labels as seen in
+the Claude desktop app, 2026-12-11).
 
 ## Step 2: getting to know the business
 
