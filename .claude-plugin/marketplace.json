@@ -1,12 +1,17 @@
 {
   "name": "solo-plugins",
   "owner": { "name": "Jacek Kuliś" },
-  "description": "Pluginy Claude dla jednoosobowych firm.",
+  "description": "Pluginy Claude dla jednoosobowych firm i małych organizacji pozarządowych.",
   "plugins": [
     {
       "name": "solo-start",
       "source": "./plugins/solo-start",
       "description": "Pierwszy krok jednoosobowej firmy z Claude: prywatność, baza wiedzy, brand book."
+    },
+    {
+      "name": "ngo-onboarding",
+      "source": "./plugins/ngo-onboarding",
+      "description": "Pierwsze kroki małej fundacji lub stowarzyszenia z Claude: strategia, mapy organizacji, newsletter, onboarding fundraisera."
     }
   ]
 }
